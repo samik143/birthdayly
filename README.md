@@ -69,16 +69,3 @@ refresh) and you'll see a new "Admin" tab in the nav bar.
   deliberate follow-up: add an `update`/`delete` policy for admins in
   `people`, mirroring the existing `select` one.
 
-## Known limitations / next steps
-
-- **Photos are stored as base64 text** directly in the `people` table, same
-  as the local-only version -- functional, but not how you'd do this at real
-  scale (Supabase Storage, with the `people` table holding just a URL, would
-  be the production-grade version. Happy to build that next if you want it).
-- **No password reset flow yet** -- Supabase Auth supports it, but the UI
-  for it isn't built into `AuthScreen.jsx` yet.
-- **Deploying**: `npm run build` still produces a static `dist/` folder you
-  can host anywhere (Netlify, Vercel, etc.) -- just make sure your `.env`
-  values are set as environment variables in whatever host you use, since
-  `.env` itself is gitignored and won't be deployed with your code.
-# birthdayly
