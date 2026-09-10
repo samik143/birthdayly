@@ -1,0 +1,13 @@
+/* These three lines pull in Tailwind's generated CSS: reset styles,
+   reusable component classes, and the utility classes (like "flex",
+   "p-4") that the app's JSX uses everywhere. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import the Inter font from Google Fonts and make it the default
+   everywhere, so we don't have to set font-family on every element. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+body {
+  font-family: "Inter", sans-serif;
+}
